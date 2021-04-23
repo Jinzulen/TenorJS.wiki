@@ -7,8 +7,8 @@
 
 # Implementations
 
-* [Web]()
-* [Discord]()
+* [Web](https://github.com/Jinzulen/TenorJS/wiki/Implementations#web)
+* [Discord](https://github.com/Jinzulen/TenorJS/wiki/Implementations#discord)
 
 # References
 * [Tenor](https://tenor.com/)
